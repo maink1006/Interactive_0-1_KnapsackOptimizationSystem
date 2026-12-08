@@ -16,15 +16,16 @@ Tải xuống các file dữ liệu mẫu bao gồm: Dataset_mau_nho,  Dataset_m
 
 Truy cập đường link để đi đến giao diện web và bắt đầu sử dụng. Đường dẫn:https://toi-uu-dau-tu.streamlit.app/ 
 
+--------------------------------------------------	
+
 Subject : Artificial Intelligence
+--------------------------------------------------
 Topic : SOLVING THE KNAPSACK PROBLEM USING BACKTRACKING AND CSO
 
 The interface is built around a real-world scenario in finance, where an investor needs to select an optimal investment portfolio under limited capital. This problem is modeled as the Knapsack Problem, aiming to maximize total profit while ensuring total investment cost does not exceed the allowed budget. Accordingly, the Backtracking and Cat Swarm Optimization algorithms are selected to support finding and optimizing effective investment plans.
 
---------------------------------------------------	
-
 Applied Knowledge
---------------------------------------------------	
+	
 Language: Python
 
 Supporting Libraries: Streamlit, Pandas, Numpy, Matplotlib, Networkx
